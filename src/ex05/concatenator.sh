@@ -1,4 +1,11 @@
 #!/bin/bash
 
-# Simple one-liner - take header from first file, append all others without headers
-head -1 $(ls 20*.csv | head -1) > combined.csv && tail -n +2 -q 20*.csv >> combined.csv
+head -1 $(ls 20*.csv | head -1) > hh_positions.csv && tail -n +2 -q 20*.csv >> hh_positions.csv
+
+# берется читается все csv файлы потом  (| ) читается только первый файл из найденных 
+# вторая хед  читает уже первую строку файла и передает ее в хх_поз
+# те каждый раз перезаписывается первая заголовочная строка 
+
+#если все ок то тогда выполняется вторая часть 
+#  берется все содержимое со 2 строки по всем файлам 
+# дополняет файл хх
