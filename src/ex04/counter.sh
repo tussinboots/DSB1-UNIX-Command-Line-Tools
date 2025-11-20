@@ -11,13 +11,3 @@ done
 
 (head -n 1 $OUTPUT_FILE; tail -n +2 $OUTPUT_FILE | sort -t',' -k2 -nr) > tmp && mv tmp $OUTPUT_FILE
 
-
-
-
-
-#awk -F',' ' '
-#echo '"Junior",'$(grep -c '"Junior"' $INPUT_FILE) >> "$OUTPUT_FILE"
-#echo '"Middle",'$(grep -c '"Middle"' $INPUT_FILE) >> "$OUTPUT_FILE"
-#echo '"Senior",'$(grep -c '"Senior"' $INPUT_FILE) >> "$OUTPUT_FILE"
-
-#awk -F',' -делит на поля
